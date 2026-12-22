@@ -1,0 +1,29 @@
+# Virtual environments (dependencies are installed via requirements.txt)
+.venv
+.venv-*
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Git & editor files
+.git/
+.gitignore
+.gitattributes
+.vscode/
+
+# Local config / tool directories (avoid leaking credentials or clutter)
+.aws/
+.agents/
+.codex/
+
+# Docs, Windows script, and Docker build files
+README.md
+LICENSE
+SECURITY.md
+run.bat
+dockerfile
+Dockerfile
+.dockerignore
